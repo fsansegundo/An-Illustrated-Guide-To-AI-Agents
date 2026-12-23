@@ -2256,7 +2256,7 @@ vertical-align: -.125em;
 <p>If not, an error message should appear.</p>
 </div>
 </div>
-<div id="cell-4" class="cell" data-execution_count="4">
+<div id="cell-4" class="cell" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> google.colab</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    IN_COLAB <span class="op">=</span> <span class="va">True</span></span>
@@ -2271,7 +2271,7 @@ vertical-align: -.125em;
 <section id="installing-packages-on-google-colab" class="level3">
 <h3 class="anchored" data-anchor-id="installing-packages-on-google-colab">Installing Packages on Google Colab</h3>
 <p><strong>NOTE</strong>: We will want to use a GPU to run the examples in this notebook. In Google Colab, go to <strong>Runtime &gt; Change runtime type &gt; Hardware accelerator &gt; GPU &gt; GPU type &gt; T4</strong>.</p>
-<div id="cell-7" class="cell" data-execution_count="5">
+<div id="cell-7" class="cell" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="op">%%</span>capture</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>pip install illustrated<span class="op">-</span>agents</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
@@ -2283,7 +2283,7 @@ vertical-align: -.125em;
 <p>This requires user authenticating the Google Drive account for data and GitHub token access.</p>
 </div>
 </div>
-<div id="cell-9" class="cell" data-execution_count="6">
+<div id="cell-9" class="cell" data-execution_count="3">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> IN_COLAB:</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="im">from</span> google.colab <span class="im">import</span> drive</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    drive.mount(<span class="st">&#39;/content/drive&#39;</span>, force_remount<span class="op">=</span><span class="va">True</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -2299,7 +2299,7 @@ vertical-align: -.125em;
 <p>This is a kind of bootstrap step where a single script in the repo handles copying the repo to Colab. Acces to this script is granted by the token stored privately in Google Drive.</p>
 </div>
 </div>
-<div id="cell-11" class="cell" data-execution_count="7">
+<div id="cell-11" class="cell" data-execution_count="4">
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> requests</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2326,7 +2326,7 @@ Repo cloned to: /content/An-Illustrated-Guide-To-AI-Agents</code></pre>
 </section>
 <section id="check-kernel-type-linux-version-and-available-space-for-colabs-vm" class="level3">
 <h3 class="anchored" data-anchor-id="check-kernel-type-linux-version-and-available-space-for-colabs-vm">Check kernel type, linux version and available space for Colab’s VM</h3>
-<div id="cell-13" class="cell" data-execution_count="8">
+<div id="cell-13" class="cell" data-execution_count="5">
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Get Colab kernel info</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Colab kernel info:&quot;</span>)</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2351,10 +2351,10 @@ Repo cloned to: /content/An-Illustrated-Guide-To-AI-Agents</code></pre>
 <pre><code>Colab kernel info:
 Python: 3.13.18
 OS: Linux-6.6.159+-x86_64-with-glibc2.39
-CPU cores: 12
-RAM: 56.9 GB total, 55.1 GB available
+CPU cores: 2
+RAM: 13.6 GB total, 12.4 GB available
 Disk: 253.1 GB total, 252.9 GB free
-Tue Dec 22 17:23:53 2026       
+Tue Dec 22 18:14:12 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
 +-----------------------------------------+------------------------+----------------------+
@@ -2362,8 +2362,8 @@ Tue Dec 22 17:23:53 2026
 | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
 |                                         |                        |               MIG M. |
 |=========================================+========================+======================|
-|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
-| N/A   38C    P8             12W /   72W |       0MiB /  23034MiB |      0%      Default |
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   35C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
 |                                         |                        |                  N/A |
 +-----------------------------------------+------------------------+----------------------+
 
@@ -2377,10 +2377,10 @@ Tue Dec 22 17:23:53 2026
 </code></pre>
 </div>
 </div>
-<div id="cell-14" class="cell" data-execution_count="9">
+<div id="cell-14" class="cell" data-execution_count="6">
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co">#!nvidia-smi        # GPU model, VRAM, driver, CUDA version</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-15" class="cell" data-execution_count="10">
+<div id="cell-15" class="cell" data-execution_count="7">
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>cat <span class="op">/</span>etc<span class="op">/</span>os<span class="op">-</span>release</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>PRETTY_NAME=&quot;Ubuntu 24.04.5 LTS&quot;
@@ -2398,14 +2398,14 @@ UBUNTU_CODENAME=noble
 LOGO=ubuntu-logo</code></pre>
 </div>
 </div>
-<div id="cell-16" class="cell" data-execution_count="11">
+<div id="cell-16" class="cell" data-execution_count="8">
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>df <span class="op">-</span>h <span class="op">/</span> <span class="op">|</span> grep <span class="op">/</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>overlay         236G  111M  236G   1% /</code></pre>
+<pre><code>overlay         236G  113M  236G   1% /</code></pre>
 </div>
 </div>
 <p>Now this are the contents of the repo folder:</p>
-<div id="cell-18" class="cell" data-execution_count="12">
+<div id="cell-18" class="cell" data-execution_count="9">
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>ls {dir_repo}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>appendix   chapter01  chapter04  chapter07  chapter10       README.md
@@ -2416,7 +2416,7 @@ booknotes  chapter03  chapter06  chapter09  pyproject.toml</code></pre>
 <section id="update-the-repo" class="level4">
 <h4 class="anchored" data-anchor-id="update-the-repo">Update the repo</h4>
 <p>If you modify the code files run this after doing a <code>git push</code></p>
-<div id="cell-20" class="cell" data-execution_count="13">
+<div id="cell-20" class="cell" data-execution_count="10">
 <div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>current_dir <span class="op">=</span> os.getcwd()</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>os.chdir(dir_repo)</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2434,7 +2434,7 @@ booknotes  chapter03  chapter06  chapter09  pyproject.toml</code></pre>
 </section>
 <section id="the-tiny-agent-class" class="level1">
 <h1>The tiny agent class</h1>
-<div id="cell-22" class="cell" data-execution_count="14">
+<div id="cell-22" class="cell" data-execution_count="11">
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> TinyAgent:</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;A minimal, modular, and educational agent framework.&quot;&quot;&quot;</span></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2458,9 +2458,9 @@ booknotes  chapter03  chapter06  chapter09  pyproject.toml</code></pre>
 <span id="cb19-21"><a href="#cb19-21" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Placeholder - will be implemented in later chapters</span></span>
 <span id="cb19-22"><a href="#cb19-22" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="ss">f&quot;Executed action: </span><span class="sc">{</span>action<span class="sc">}</span><span class="ss">&quot;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<div id="cell-23" class="cell" data-execution_count="15">
+<div id="cell-23" class="cell" data-execution_count="12">
 <div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> illustrated_agents.chapters.ch1 <span class="im">import</span> agent_annotated<span class="op">;</span> agent_annotated</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-display" data-execution_count="15">
+<div class="cell-output cell-output-display" data-execution_count="12">
 <style>
 pre{line-height:1.5em!important}
 pre { line-height: 125%; }
@@ -2468,95 +2468,95 @@ td.linenos .normal { color: #6e7681; background-color: #0d1117; padding-left: 5p
 span.linenos { color: #6e7681; background-color: #0d1117; padding-left: 5px; padding-right: 5px; }
 td.linenos .special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
 span.linenos.special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
-.ca-053213a6 .hll { background-color: #6e7681 }
-.ca-053213a6 { background: #0d1117; color: #E6EDF3 }
-.ca-053213a6 .c { color: #8B949E; font-style: italic } 
-.ca-053213a6 .err { color: #F85149 } 
-.ca-053213a6 .esc { color: #E6EDF3 } 
-.ca-053213a6 .g { color: #E6EDF3 } 
-.ca-053213a6 .k { color: #FF7B72 } 
-.ca-053213a6 .l { color: #A5D6FF } 
-.ca-053213a6 .n { color: #E6EDF3 } 
-.ca-053213a6 .o { color: #FF7B72; font-weight: bold } 
-.ca-053213a6 .x { color: #E6EDF3 } 
-.ca-053213a6 .p { color: #E6EDF3 } 
-.ca-053213a6 .ch { color: #8B949E; font-style: italic } 
-.ca-053213a6 .cm { color: #8B949E; font-style: italic } 
-.ca-053213a6 .cp { color: #8B949E; font-weight: bold; font-style: italic } 
-.ca-053213a6 .cpf { color: #8B949E; font-style: italic } 
-.ca-053213a6 .c1 { color: #8B949E; font-style: italic } 
-.ca-053213a6 .cs { color: #8B949E; font-weight: bold; font-style: italic } 
-.ca-053213a6 .gd { color: #FFA198; background-color: #490202 } 
-.ca-053213a6 .ge { color: #E6EDF3; font-style: italic } 
-.ca-053213a6 .ges { color: #E6EDF3; font-weight: bold; font-style: italic } 
-.ca-053213a6 .gr { color: #FFA198 } 
-.ca-053213a6 .gh { color: #79C0FF; font-weight: bold } 
-.ca-053213a6 .gi { color: #56D364; background-color: #0F5323 } 
-.ca-053213a6 .go { color: #8B949E } 
-.ca-053213a6 .gp { color: #8B949E } 
-.ca-053213a6 .gs { color: #E6EDF3; font-weight: bold } 
-.ca-053213a6 .gu { color: #79C0FF } 
-.ca-053213a6 .gt { color: #FF7B72 } 
-.ca-053213a6 .g-Underline { color: #E6EDF3; text-decoration: underline } 
-.ca-053213a6 .kc { color: #79C0FF } 
-.ca-053213a6 .kd { color: #FF7B72 } 
-.ca-053213a6 .kn { color: #FF7B72 } 
-.ca-053213a6 .kp { color: #79C0FF } 
-.ca-053213a6 .kr { color: #FF7B72 } 
-.ca-053213a6 .kt { color: #FF7B72 } 
-.ca-053213a6 .ld { color: #79C0FF } 
-.ca-053213a6 .m { color: #A5D6FF } 
-.ca-053213a6 .s { color: #A5D6FF } 
-.ca-053213a6 .na { color: #E6EDF3 } 
-.ca-053213a6 .nb { color: #E6EDF3 } 
-.ca-053213a6 .nc { color: #F0883E; font-weight: bold } 
-.ca-053213a6 .no { color: #79C0FF; font-weight: bold } 
-.ca-053213a6 .nd { color: #D2A8FF; font-weight: bold } 
-.ca-053213a6 .ni { color: #FFA657 } 
-.ca-053213a6 .ne { color: #F0883E; font-weight: bold } 
-.ca-053213a6 .nf { color: #D2A8FF; font-weight: bold } 
-.ca-053213a6 .nl { color: #79C0FF; font-weight: bold } 
-.ca-053213a6 .nn { color: #FF7B72 } 
-.ca-053213a6 .nx { color: #E6EDF3 } 
-.ca-053213a6 .py { color: #79C0FF } 
-.ca-053213a6 .nt { color: #7EE787 } 
-.ca-053213a6 .nv { color: #79C0FF } 
-.ca-053213a6 .ow { color: #FF7B72; font-weight: bold } 
-.ca-053213a6 .pm { color: #E6EDF3 } 
-.ca-053213a6 .w { color: #6E7681 } 
-.ca-053213a6 .mb { color: #A5D6FF } 
-.ca-053213a6 .mf { color: #A5D6FF } 
-.ca-053213a6 .mh { color: #A5D6FF } 
-.ca-053213a6 .mi { color: #A5D6FF } 
-.ca-053213a6 .mo { color: #A5D6FF } 
-.ca-053213a6 .sa { color: #79C0FF } 
-.ca-053213a6 .sb { color: #A5D6FF } 
-.ca-053213a6 .sc { color: #A5D6FF } 
-.ca-053213a6 .dl { color: #79C0FF } 
-.ca-053213a6 .sd { color: #A5D6FF } 
-.ca-053213a6 .s2 { color: #A5D6FF } 
-.ca-053213a6 .se { color: #79C0FF } 
-.ca-053213a6 .sh { color: #79C0FF } 
-.ca-053213a6 .si { color: #A5D6FF } 
-.ca-053213a6 .sx { color: #A5D6FF } 
-.ca-053213a6 .sr { color: #79C0FF } 
-.ca-053213a6 .s1 { color: #A5D6FF } 
-.ca-053213a6 .ss { color: #A5D6FF } 
-.ca-053213a6 .bp { color: #E6EDF3 } 
-.ca-053213a6 .fm { color: #D2A8FF; font-weight: bold } 
-.ca-053213a6 .vc { color: #79C0FF } 
-.ca-053213a6 .vg { color: #79C0FF } 
-.ca-053213a6 .vi { color: #79C0FF } 
-.ca-053213a6 .vm { color: #79C0FF } 
-.ca-053213a6 .il { color: #A5D6FF } 
-.ca-053213a6{background:#0d1117!important;color:#e6edf3!important;font-size:14px}
-.ca-053213a6 pre{margin:0;padding:0;line-height:1.5em!important;background:#0d1117!important;color:#e6edf3!important}
-.ca-053213a6 code{background:#0d1117!important;color:#e6edf3!important}
-.ca-053213a6 .hll{background:#3d4626!important;display:block;width:100%}
-.ca-053213a6 .linenos{background:#0d1117!important;color:#e6edf3!important}
+.ca-0a223a05 .hll { background-color: #6e7681 }
+.ca-0a223a05 { background: #0d1117; color: #E6EDF3 }
+.ca-0a223a05 .c { color: #8B949E; font-style: italic } 
+.ca-0a223a05 .err { color: #F85149 } 
+.ca-0a223a05 .esc { color: #E6EDF3 } 
+.ca-0a223a05 .g { color: #E6EDF3 } 
+.ca-0a223a05 .k { color: #FF7B72 } 
+.ca-0a223a05 .l { color: #A5D6FF } 
+.ca-0a223a05 .n { color: #E6EDF3 } 
+.ca-0a223a05 .o { color: #FF7B72; font-weight: bold } 
+.ca-0a223a05 .x { color: #E6EDF3 } 
+.ca-0a223a05 .p { color: #E6EDF3 } 
+.ca-0a223a05 .ch { color: #8B949E; font-style: italic } 
+.ca-0a223a05 .cm { color: #8B949E; font-style: italic } 
+.ca-0a223a05 .cp { color: #8B949E; font-weight: bold; font-style: italic } 
+.ca-0a223a05 .cpf { color: #8B949E; font-style: italic } 
+.ca-0a223a05 .c1 { color: #8B949E; font-style: italic } 
+.ca-0a223a05 .cs { color: #8B949E; font-weight: bold; font-style: italic } 
+.ca-0a223a05 .gd { color: #FFA198; background-color: #490202 } 
+.ca-0a223a05 .ge { color: #E6EDF3; font-style: italic } 
+.ca-0a223a05 .ges { color: #E6EDF3; font-weight: bold; font-style: italic } 
+.ca-0a223a05 .gr { color: #FFA198 } 
+.ca-0a223a05 .gh { color: #79C0FF; font-weight: bold } 
+.ca-0a223a05 .gi { color: #56D364; background-color: #0F5323 } 
+.ca-0a223a05 .go { color: #8B949E } 
+.ca-0a223a05 .gp { color: #8B949E } 
+.ca-0a223a05 .gs { color: #E6EDF3; font-weight: bold } 
+.ca-0a223a05 .gu { color: #79C0FF } 
+.ca-0a223a05 .gt { color: #FF7B72 } 
+.ca-0a223a05 .g-Underline { color: #E6EDF3; text-decoration: underline } 
+.ca-0a223a05 .kc { color: #79C0FF } 
+.ca-0a223a05 .kd { color: #FF7B72 } 
+.ca-0a223a05 .kn { color: #FF7B72 } 
+.ca-0a223a05 .kp { color: #79C0FF } 
+.ca-0a223a05 .kr { color: #FF7B72 } 
+.ca-0a223a05 .kt { color: #FF7B72 } 
+.ca-0a223a05 .ld { color: #79C0FF } 
+.ca-0a223a05 .m { color: #A5D6FF } 
+.ca-0a223a05 .s { color: #A5D6FF } 
+.ca-0a223a05 .na { color: #E6EDF3 } 
+.ca-0a223a05 .nb { color: #E6EDF3 } 
+.ca-0a223a05 .nc { color: #F0883E; font-weight: bold } 
+.ca-0a223a05 .no { color: #79C0FF; font-weight: bold } 
+.ca-0a223a05 .nd { color: #D2A8FF; font-weight: bold } 
+.ca-0a223a05 .ni { color: #FFA657 } 
+.ca-0a223a05 .ne { color: #F0883E; font-weight: bold } 
+.ca-0a223a05 .nf { color: #D2A8FF; font-weight: bold } 
+.ca-0a223a05 .nl { color: #79C0FF; font-weight: bold } 
+.ca-0a223a05 .nn { color: #FF7B72 } 
+.ca-0a223a05 .nx { color: #E6EDF3 } 
+.ca-0a223a05 .py { color: #79C0FF } 
+.ca-0a223a05 .nt { color: #7EE787 } 
+.ca-0a223a05 .nv { color: #79C0FF } 
+.ca-0a223a05 .ow { color: #FF7B72; font-weight: bold } 
+.ca-0a223a05 .pm { color: #E6EDF3 } 
+.ca-0a223a05 .w { color: #6E7681 } 
+.ca-0a223a05 .mb { color: #A5D6FF } 
+.ca-0a223a05 .mf { color: #A5D6FF } 
+.ca-0a223a05 .mh { color: #A5D6FF } 
+.ca-0a223a05 .mi { color: #A5D6FF } 
+.ca-0a223a05 .mo { color: #A5D6FF } 
+.ca-0a223a05 .sa { color: #79C0FF } 
+.ca-0a223a05 .sb { color: #A5D6FF } 
+.ca-0a223a05 .sc { color: #A5D6FF } 
+.ca-0a223a05 .dl { color: #79C0FF } 
+.ca-0a223a05 .sd { color: #A5D6FF } 
+.ca-0a223a05 .s2 { color: #A5D6FF } 
+.ca-0a223a05 .se { color: #79C0FF } 
+.ca-0a223a05 .sh { color: #79C0FF } 
+.ca-0a223a05 .si { color: #A5D6FF } 
+.ca-0a223a05 .sx { color: #A5D6FF } 
+.ca-0a223a05 .sr { color: #79C0FF } 
+.ca-0a223a05 .s1 { color: #A5D6FF } 
+.ca-0a223a05 .ss { color: #A5D6FF } 
+.ca-0a223a05 .bp { color: #E6EDF3 } 
+.ca-0a223a05 .fm { color: #D2A8FF; font-weight: bold } 
+.ca-0a223a05 .vc { color: #79C0FF } 
+.ca-0a223a05 .vg { color: #79C0FF } 
+.ca-0a223a05 .vi { color: #79C0FF } 
+.ca-0a223a05 .vm { color: #79C0FF } 
+.ca-0a223a05 .il { color: #A5D6FF } 
+.ca-0a223a05{background:#0d1117!important;color:#e6edf3!important;font-size:14px}
+.ca-0a223a05 pre{margin:0;padding:0;line-height:1.5em!important;background:#0d1117!important;color:#e6edf3!important}
+.ca-0a223a05 code{background:#0d1117!important;color:#e6edf3!important}
+.ca-0a223a05 .hll{background:#3d4626!important;display:block;width:100%}
+.ca-0a223a05 .linenos{background:#0d1117!important;color:#e6edf3!important}
 </style>
 <div style="display:inline-flex;align-items:flex-start;background:#0d1117;border-radius:8px;border:1px solid #444;margin:10px 0;font-family:monospace;font-size:14px;line-height:1.5em">
-<div style="flex:3;overflow-x:auto;background:#0d1117"><div class="ca-053213a6"><pre><span class="linenos"> 1</span><span class="k">class</span><span class="w"> </span><span class="nc">TinyAgent</span><span class="p">:</span>
+<div style="flex:3;overflow-x:auto;background:#0d1117"><div class="ca-0a223a05"><pre><span class="linenos"> 1</span><span class="k">class</span><span class="w"> </span><span class="nc">TinyAgent</span><span class="p">:</span>
 <span class="linenos"> 2</span><span class="w">    </span><span class="sd">&quot;&quot;&quot;A minimal, modular, and educational agent framework.&quot;&quot;&quot;</span>
 <span class="linenos"> 3</span>
 <span class="linenos"> 4</span>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
@@ -2588,26 +2588,39 @@ which will be implemented in later chapters.
 </div>
 </div>
 <p>Then, all that is left to do is “run” the Agent, which gives back nothing more than what is has received. After all, without a “brain”, there is nothing more than your <code>TinyAgent</code> can do:</p>
-<div id="cell-25" class="cell" data-execution_count="16">
+<div id="cell-25" class="cell" data-execution_count="13">
 <div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>agent <span class="op">=</span> TinyAgent()</span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>agent.run(<span class="st">&quot;What is 2 + 2?&quot;</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-display" data-execution_count="16">
+<div class="cell-output cell-output-display" data-execution_count="13">
 <pre><code>&#39;Received: What is 2 + 2?&#39;</code></pre>
+</div>
+</div>
+<div id="cell-27" class="cell" data-execution_count="14">
+<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> illustrated_agents.chapters.ch1 <span class="im">import</span> what_we_built<span class="op">;</span> what_we_built</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-display">
+<pre style="white-space:pre;overflow-x:auto;line-height:normal;font-family:Menlo,&#39;DejaVu Sans Mono&#39;,consolas,&#39;Courier New&#39;,monospace"><span style="color: #7f7f7f; text-decoration-color: #7f7f7f">╭───────────────────────────────────────────────── What We Built ─────────────────────────────────────────────────╮</span>
+<span style="color: #7f7f7f; text-decoration-color: #7f7f7f">│</span> <span style="font-weight: bold">TinyAgent</span>                                                                                                       <span style="color: #7f7f7f; text-decoration-color: #7f7f7f">│</span>
+<span style="color: #7f7f7f; text-decoration-color: #7f7f7f">│</span> └── <span style="color: #008000; text-decoration-color: #008000; font-weight: bold">agent.py</span> <span style="color: #7f7f7f; text-decoration-color: #7f7f7f">← </span><span style="font-weight: bold">New </span><span style="color: #7f7f7f; text-decoration-color: #7f7f7f; font-weight: bold">(`TinyAgent` skeleton - The start of something cool ;))</span>                                      <span style="color: #7f7f7f; text-decoration-color: #7f7f7f">│</span>
+<span style="color: #7f7f7f; text-decoration-color: #7f7f7f">╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</span>
+</pre>
+</div>
+<div class="cell-output cell-output-display" data-execution_count="14">
+<pre><code></code></pre>
 </div>
 </div>
 <section id="automatic-colab-kernel-shutdown-when-finished" class="level2">
 <h2 class="anchored" data-anchor-id="automatic-colab-kernel-shutdown-when-finished">Automatic Colab Kernel Shutdown when finished</h2>
 <p>In the following notebooks we will run this.</p>
-<div id="cell-27" class="cell" data-execution_count="17">
-<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> time</span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> runtime</span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Ensuring all relevant files are saved to Google Drive...&quot;</span>)</span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>time.sleep(<span class="dv">120</span>)  <span class="co"># Give the I/O pipeline a few seconds to finish writing files</span></span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a><span class="co"># --- The Colab Switch ---</span></span>
-<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Notebook execution finished. Terminating Colab server.&quot;</span>)</span>
-<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>runtime.unassign()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="cell-29" class="cell" data-execution_count="15">
+<div class="sourceCode cell-code" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> time</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> runtime</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Ensuring all relevant files are saved to Google Drive...&quot;</span>)</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>time.sleep(<span class="dv">120</span>)  <span class="co"># Give the I/O pipeline a few seconds to finish writing files</span></span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a><span class="co"># --- The Colab Switch ---</span></span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Notebook execution finished. Terminating Colab server.&quot;</span>)</span>
+<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>runtime.unassign()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Ensuring all relevant files are saved to Google Drive...
 Notebook execution finished. Terminating Colab server.</code></pre>
